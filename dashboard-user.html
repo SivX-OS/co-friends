@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hustle Hub Dashboard</title>
+  <link rel="stylesheet" href="dashboard-user.css" />
+  <link rel="stylesheet" href="profile-card.css" />
+
+</head>
+<body>
+  
+  <header class="top-bar">
+  <div class="left-section">
+    <button id="menuBtn" class="icon-btn" aria-label="Menu">
+      <!-- Hamburger Icon -->
+      <svg width="24" height="24" fill="white" viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h16" stroke="white" stroke-width="2" stroke-linecap="round" />
+      </svg>
+    </button>
+    <div class="hub-name">Hustle Hub</div>
+    
+  </div>
+   
+
+  <div class="center-section">
+    <div class="search-wrapper">
+      <input type="text" id="searchBar" placeholder="Search" />
+          <!-- Search Icon --> 
+      <div class="search-icon search-icon-button" id="searchIcon">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8" stroke="white" stroke-width="2"/>
+          <line x1="16" y1="16" x2="22" y2="22" stroke="white" stroke-width="2"/>
+        </svg>
+      </div>
+      <div id="searchResults" class="search-results"></div>
+      
+    </div>
+  </div>
+  
+    <div class="right-section">
+      <!-- Messages Icon -->
+       <div class="tooltip-container">
+      <button class="live-badge">LIVE</button>
+      <span class="tooltip-text">go live</span>
+      </div>
+      <div class="tooltip-container">
+    <button id="messages" class="icon-btn message" aria-label="Messages">
+      <svg width="24" height="24" fill="none" viewBox="0 0 24 24">
+        <path d="M4 4h16v14H5.17L4 20V4z" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+      </svg>
+    </button>
+      <span class="tooltip-text">Messages</span>
+    </div>
+
+    <!-- Notifications Icon -->
+     <div class="tooltip-container">
+    <button id="notifications" class="icon-btn notification" aria-label="Notifications">
+      <svg width="24" height="24" fill="none" viewBox="0 0 24 24">
+        <path d="M18 16v-5a6 6 0 10-12 0v5l-2 2h16l-2-2z" stroke="white" stroke-width="2"/>
+        <path d="M13.73 21a2 2 0 01-3.46 0" stroke="white" stroke-width="2"/>
+      </svg>
+    </button>
+      <span class="tooltip-text">Notifications</span>
+    </div>  
+
+    <!-- Iron Selector -->
+    <select id="ironSelector" class="iron-selector">
+      <option value="all">All</option>
+      <option value="services">Services</option>
+      <option value="products">Products</option>
+      <option value="hustlers">Hustlers</option>
+      <option value="shots">Shots</option>
+      <option value="videos">Videos</option>
+    </select>
+ 
+  </div>
+</header>
+
+<aside id="sidebar" class="sidebar">
+  <nav>
+    <button id="closeSidebarBtn" class="close-btn" aria-label="Close Sidebar">x</button>
+    <ul>
+      <li><a href="#"><svg class="icon"><use xlink:href="#user-icon"/></svg> Profile</a></li>
+      <li><a href="#"><svg class="icon"><use xlink:href="#earnings-icon"/></svg> Earnings</a></li>
+      <li><a href="#"><svg class="icon"><use xlink:href="#explore-icon"/></svg> Explore</a></li>
+      <li><a href="#"><svg class="icon"><use xlink:href="#settings-icon"/></svg> Settings</a></li>
+      <li><a href="#"><svg class="icon"><use xlink:href="#you-icon"/></svg> Engagement</a></li>
+      <li><a href="login.html"><svg class="icon"><use xlink:href="#logout-icon"/></svg> Logout</a></li>
+    </ul>
+  </nav>
+</aside>
+
+
+  <div class="dashboard-content">
+    <main class="dashboard">
+    <section class="greeting">
+      <h2>Welcome, User</h2>
+    </section>
+
+    <section class="discover">
+       <h3>Discover Hustlers</h3>
+       <!--<small style="margin-left: 10px; color: #666;">← Scroll to see more →</small>-->
+        <div class="scroll-container-wrapper">
+         <div class="scroll-container" id="scrollContainer">
+           <div class="scroll-fade-arrow-left left-arrow">&#8592;</div> <!--LEFT ARROW -->
+       <div class="card-row">
+           <!-- ✅ Profile Card Starts Here -->
+        <div class="profile-card">
+          <div class="profile-header">
+            <img src="https://via.placeholder.com/50" alt="User Profile" class="profile-img">
+            <div>
+              <h4>Samantha Lebelo</h4>
+              <p>House of Bake • Custom Cakes & Pastries</p>
+            </div>
+            <span class="time">2h</span>
+          </div>
+          <p class="status-text">
+            Busy week ahead! 🎂 Working on several orders, including a wedding cake with intricate floral decorations. Excited to bring these visions to life!
+          </p>
+          <img src="https://via.placeholder.com/300x200" class="status-image" alt="Wedding Cake">
+          <div class="post-actions">
+            <button>💬 15</button>
+            <button>🤍 Like</button>
+            <button>❤️ 48</button>
+            <button>🔁 Boost</button>
+            <button>🔖 Bookmark</button>
+            <button>⋯</button>
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-header">
+            <img src="https://via.placeholder.com/50" alt="User Profile" class="profile-img">
+            <div>
+              <h4>Samantha Lebelo</h4>
+              <p>House of Bake • Custom Cakes & Pastries</p>
+            </div>
+            <span class="time">2h</span>
+          </div>
+          <p class="status-text">
+            Busy week ahead! 🎂 Working on several orders, including a wedding cake with intricate floral decorations. Excited to bring these visions to life!
+          </p>
+          <img src="https://via.placeholder.com/300x200" class="status-image" alt="Wedding Cake">
+          <div class="post-actions">
+            <button>💬 15</button>
+            <button>🤍 Like</button>
+            <button>❤️ 48</button>
+            <button>🔁 Boost</button>
+            <button>🔖 Bookmark</button>
+            <button>⋯</button>
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-header">
+            <img src="https://via.placeholder.com/50" alt="User Profile" class="profile-img">
+            <div>
+              <h4>Samantha Lebelo</h4>
+              <p>House of Bake • Custom Cakes & Pastries</p>
+            </div>
+            <span class="time">2h</span>
+          </div>
+          <p class="status-text">
+            Busy week ahead! 🎂 Working on several orders, including a wedding cake with intricate floral decorations. Excited to bring these visions to life!
+          </p>
+          <img src="https://via.placeholder.com/300x200" class="status-image" alt="Wedding Cake">
+          <div class="post-actions">
+            <button>💬 15</button>
+            <button>🤍 Like</button>
+            <button>❤️ 48</button>
+            <button>🔁 Boost</button>
+            <button>🔖 Bookmark</button>
+            <button>⋯</button>
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-header">
+            <img src="https://via.placeholder.com/50" alt="User Profile" class="profile-img">
+            <div>
+              <h4>Samantha Lebelo</h4>
+              <p>House of Bake • Custom Cakes & Pastries</p>
+            </div>
+            <span class="time">2h</span>
+          </div>
+          <p class="status-text">
+            Busy week ahead! 🎂 Working on several orders, including a wedding cake with intricate floral decorations. Excited to bring these visions to life!
+          </p>
+          <img src="https://via.placeholder.com/300x200" class="status-image" alt="Wedding Cake">
+          <div class="post-actions">
+            <button>💬 15</button>
+            <button>🤍 Like</button>
+            <button>❤️ 48</button>
+            <button>🔁 Boost</button>
+            <button>🔖 Bookmark</button>
+            <button>⋯</button>
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-header">
+            <img src="https://via.placeholder.com/50" alt="User Profile" class="profile-img">
+            <div>
+              <h4>Samantha Lebelo</h4>
+              <p>House of Bake • Custom Cakes & Pastries</p>
+            </div>
+            <span class="time">2h</span>
+          </div>
+          <p class="status-text">
+            Busy week ahead! 🎂 Working on several orders, including a wedding cake with intricate floral decorations. Excited to bring these visions to life!
+          </p>
+          <img src="https://via.placeholder.com/300x200" class="status-image" alt="Wedding Cake">
+          <div class="post-actions">
+            <button>💬 15</button>
+            <button>🤍 Like</button>
+            <button>❤️ 48</button>
+            <button>🔁 Boost</button>
+            <button>🔖 Bookmark</button>
+            <button>⋯</button>
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-header">
+            <img src="https://via.placeholder.com/50" alt="User Profile" class="profile-img">
+            <div>
+              <h4>Samantha Lebelo</h4>
+              <p>House of Bake • Custom Cakes & Pastries</p>
+            </div>
+            <span class="time">2h</span>
+          </div>
+          <p class="status-text">
+            Busy week ahead! 🎂 Working on several orders, including a wedding cake with intricate floral decorations. Excited to bring these visions to life!
+          </p>
+          <img src="https://via.placeholder.com/300x200" class="status-image" alt="Wedding Cake">
+          <div class="post-actions">
+            <button>💬 15</button>
+            <button>🤍 Like</button>
+            <button>❤️ 48</button>
+            <button>🔁 Boost</button>
+            <button>🔖 Bookmark</button>
+            <button>⋯</button>
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-header">
+            <img src="https://via.placeholder.com/50" alt="User Profile" class="profile-img">
+            <div>
+              <h4>Samantha Lebelo</h4>
+              <p>House of Bake • Custom Cakes & Pastries</p>
+            </div>
+            <span class="time">2h</span>
+          </div>
+          <p class="status-text">
+            Busy week ahead! 🎂 Working on several orders, including a wedding cake with intricate floral decorations. Excited to bring these visions to life!
+          </p>
+          <img src="https://via.placeholder.com/300x200" class="status-image" alt="Wedding Cake">
+          <div class="post-actions">
+            <button>💬 15</button>
+            <button>🤍 Like</button>
+            <button>❤️ 48</button>
+            <button>🔁 Boost</button>
+            <button>🔖 Bookmark</button>
+            <button>⋯</button>
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-header">
+            <img src="https://via.placeholder.com/50" alt="User Profile" class="profile-img">
+            <div>
+              <h4>Samantha Lebelo</h4>
+              <p>House of Bake • Custom Cakes & Pastries</p>
+            </div>
+            <span class="time">2h</span>
+          </div>
+          <p class="status-text">
+            Busy week ahead! 🎂 Working on several orders, including a wedding cake with intricate floral decorations. Excited to bring these visions to life!
+          </p>
+          <img src="https://via.placeholder.com/300x200" class="status-image" alt="Wedding Cake">
+          <div class="post-actions">
+            <button>💬 15</button>
+            <button>🤍 Like</button>
+            <button>❤️ 48</button>
+            <button>🔁 Boost</button>
+            <button>🔖 Bookmark</button>
+            <button>⋯</button>
+          </div>
+        </div>
+        <!-- ✅ You can duplicate this .profile-card for more hustlers -->
+
+       </div>
+       </div>
+       <!--<div class="hover-zone">-->
+         <div class="scroll-fade-arrow right-arrow">&#8594;</div> <!-- RIGHT ARROW -->
+       </div>
+         <!-- Modal overlay for full view -->
+      </div>
+    </section>
+
+
+    <section class="videos">
+      <h3>Snaps</h3>
+      <div class="card-row">
+        <div class="card video">
+          <img src="https://via.placeholder.com/150" alt="Video 1" />
+          <p>Baking cookies</p>
+        </div>
+        <div class="card video">
+          <img src="https://via.placeholder.com/150" alt="Video 2" />
+          <p>Hair stylist</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tools">
+      <h3>Explore Tools</h3>
+      <div class="button-grid">
+        <button>Track Expenses</button>
+        <button>Invoices</button>
+        <button>Boost Business</button>
+        <button>Learning Hub</button>
+        <button>Hustler Chat</button>
+      </div>
+    </section>
+
+    <section class="listings">
+      <h3>Filtered Listings</h3>
+      <div class="listing-grid">
+        <button>Pet Grooming</button>
+        <button>Handyman</button>
+        <button>Tech Repairs</button>
+        <button>Cleaning Services</button>
+      </div>
+    </section>
+  </main>
+
+  </div>
+
+
+   <svg style="display:none;">
+  <symbol id="user-icon" viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4 0-8 2-8 4v2h16v-2c0-2-4-4-8-4z" fill="white"/></symbol>
+  <symbol id="earnings-icon" viewBox="0 0 24 24"><path d="M4 4h16v16H4z M12 6v12M6 12h12" stroke="white" stroke-width="2" fill="none"/></symbol>
+  <symbol id="explore-icon" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zM16 8l-4 8-4-4z" stroke="white" stroke-width="2" fill="none"/></symbol>
+  <symbol id="settings-icon" viewBox="0 0 24 24"><path d="M12 15a3 3 0 1 1 3-3 3 3 0 0 1-3 3zm8-3a8 8 0 1 1-8-8" stroke="white" stroke-width="2" fill="none"/></symbol>
+  <symbol id="you-icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" stroke="white" stroke-width="2" fill="none"/><path d="M4 20c1-4 5-6 8-6s7 2 8 6" stroke="white" stroke-width="2" fill="none"/></symbol>
+  <symbol id="logout-icon" viewBox="0 0 24 24"><path d="M16 17l5-5-5-5M21 12H9M12 19v2H5V3h7v2" stroke="white" stroke-width="2" fill="none"/></symbol>
+</svg>
+  <script src="dashboard-user.js"></script>
+  <script src="profile-card.js"></script>
+
+</body>
+</html> 

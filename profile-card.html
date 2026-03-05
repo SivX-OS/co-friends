@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Hustlers</title>
+  <link rel="stylesheet" href="profile-card.css">
+</head>
+<body>
+  <section class="discover">
+    <h3>Discover Hustlers</h3>
+    <div class="scroll-container-wrapper">
+      <div class="scroll-container" id="scrollContainer">
+        <div class="scroll-fade-arrow-left left-arrow">&#8592;</div>
+        <div class="card-row">
+
+          <div class="profile-card">
+            <div class="profile-header">
+              <img src="https://via.placeholder.com/50" alt="User Profile" class="profile-img">
+              <div>
+                <h4>Samantha Lebelo</h4>
+                <p>House of Bake • Custom Cakes & Pastries</p>
+              </div>
+              <span class="time">2h</span>
+            </div>
+            <p class="status-text">
+              Busy week ahead! 🎂 Working on several orders, including a wedding cake with intricate floral decorations. Excited to bring these visions to life!
+            </p>
+            <img src="https://via.placeholder.com/300x200" class="status-image" alt="Wedding Cake">
+            <div class="post-actions">
+              <button>💬 15</button>
+              <button>🤍 Like</button>
+              <button>❤️ 48</button>
+              <button>🔁 Boost</button>
+              <button>🔖 Bookmark</button>
+              <button>⋯</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-fade-arrow right-arrow">&#8594;</div>
+    </div>
+  </section>
+  <!--<script src="profile-card.js"></script>-->
+    <!-- WhatsApp-style full-screen status viewer -->
+<div class="status-viewer" id="statusViewer">
+  <div class="status-slide" id="statusSlide">
+    <img src="" id="statusImage" alt="Status Content">
+    <p id="statusText"></p>
+  </div>
+  <div class="status-nav">
+    <button onclick="prevStatus()">⟵</button>
+    <button onclick="closeStatus()">✕</button>
+    <button onclick="nextStatus()">⟶</button>
+  </div>
+</div>
+
+<script src="profile-card.js" defer></script>
+
+</body>
+</html>

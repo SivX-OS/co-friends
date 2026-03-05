@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="register">
+    <div class="register-page">
+       <a href="index.html"> <img src="images/file_0000000031a461f9bbee70b8d6629966.png" alt="FNB Logo" class="brand-logo" /></a>
+   <h2><span style="color:#61af7c;">Hustle Hub</span></h2>
+   <h3>Create Your Hustle Hub Account</h3>
+    <div id="popupMessage" class="popup-message">Account successfully created!</div>
+
+   <form id="registerForm">
+    <input type="text" placeholder="Name and Surname" id="fullname" required />
+    <input type="text" placeholder="Phone Number" id="phonenumber" required />
+    <input type="email" placeholder="Email Address" id="email" required />
+
+    <div class="password-wrapper">
+      <input type="password" placeholder="Password" id="password" required />
+      <span class="toggle-password" onclick="togglePassword('password')">👁</span> <!--when user clicks the eyes, function = triggered-->
+    </div>
+
+
+    <div class="password-wrapper">
+      <input type="password" placeholder="Confirm Password" id="confirmpassword" required />
+      <span class="toggle-password" onclick="togglePassword('confirmpassword')">👁</span>
+    </div>
+    <button type="submit" class="create-account">CREATE ACCOUNT</button>
+   </form>
+
+   <div class="link-container">
+    <p>Already have an account? <a href="login.html">Log in</a></p>
+    <p>By signing up, you agree to our <a href="#">Terms</a> & <a href="#">Privacy Policy</a>.</p>
+    <p><a href="index.html">Back to Home</a></p>
+  </div>
+</div>
+  </div>
+
+  </section>
+
+    <script src="register.js"></script>
+</body>
+</html>
